@@ -1,0 +1,401 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+    --background: #f4efe3;
+    --paper: #eae1d1;
+    --maroon: #5a1725;
+    --dark: #3d0d18;
+    --text: #241f1d;
+    --muted: #817568;
+    --border: #c9bdaa;
+    --green: #5b6a45;
+    --white: #fffdf8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+}
+
+header {
+    min-height: 75px;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    background: var(--background);
+}
+
+.logo {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--maroon);
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+}
+
+nav button {
+    background: transparent;
+    color: var(--text);
+    padding: 10px;
+    font-size: 14px;
+}
+
+nav button:hover {
+    color: var(--maroon);
+}
+
+#app {
+    width: 86%;
+    max-width: 1100px;
+    min-height: 75vh;
+    margin: 45px auto;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 60px 0;
+}
+
+.hero-content {
+    max-width: 570px;
+}
+
+.kicker {
+    color: var(--maroon);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+h1, h2, h3 {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 68px);
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.puzzle-art {
+    display: grid;
+    grid-template-columns: repeat(3, 65px);
+    gap: 8px;
+    transform: rotate(4deg);
+}
+
+.puzzle-art span {
+    height: 65px;
+    display: grid;
+    place-items: center;
+    background: var(--paper);
+    color: var(--maroon);
+    border: 1px solid var(--border);
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.puzzle-art span:nth-child(5) {
+    background: var(--maroon);
+    color: white;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 5px;
+    background: var(--maroon);
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    margin: 5px;
+}
+
+.btn:hover {
+    background: var(--dark);
+}
+
+.btn.secondary {
+    background: var(--paper);
+    color: var(--maroon);
+    border: 1px solid var(--border);
+}
+
+.section-title {
+    margin-bottom: 25px;
+}
+
+.section-title h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.game-card, .panel {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.game-card {
+    transition: transform 0.2s;
+}
+
+.game-card:hover {
+    transform: translateY(-4px);
+}
+
+.game-icon {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.game-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.game-card p {
+    min-height: 55px;
+    font-size: 14px;
+}
+
+.game-card button {
+    margin-top: 15px;
+}
+
+.panel {
+    max-width: 700px;
+    margin: 25px auto;
+}
+
+.panel h2 {
+    margin-bottom: 15px;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 15px 0;
+    padding: 12px;
+    background: var(--paper);
+    border-radius: 5px;
+}
+
+select, input {
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    font: inherit;
+    background: var(--white);
+    max-width: 100%;
+}
+
+.game-area {
+    text-align: center;
+}
+
+.game-area h2 {
+    margin-bottom: 10px;
+}
+
+.game-info {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+    color: var(--muted);
+}
+
+.memory-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 75px);
+    justify-content: center;
+    gap: 10px;
+    margin: 25px auto;
+}
+
+.memory-card {
+    height: 75px;
+    background: var(--paper);
+    color: var(--maroon);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.memory-card.open {
+    background: var(--maroon);
+    color: white;
+}
+
+.sequence-box {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 5px;
+    padding: 25px;
+    background: var(--paper);
+    margin: 20px 0;
+    border-radius: 6px;
+}
+
+.sliding-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 75px);
+    gap: 8px;
+    justify-content: center;
+    margin: 25px auto;
+}
+
+.tile {
+    height: 75px;
+    background: var(--maroon);
+    color: white;
+    border-radius: 5px;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.tile.empty {
+    background: var(--paper);
+    border: 1px dashed var(--border);
+}
+
+.word-box {
+    font-size: 30px;
+    letter-spacing: 7px;
+    font-weight: 700;
+    color: var(--maroon);
+    margin: 25px 0;
+}
+
+.sudoku-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 55px);
+    justify-content: center;
+    margin: 20px auto;
+}
+
+.sudoku-cell {
+    width: 55px;
+    height: 55px;
+    text-align: center;
+    border: 1px solid var(--border);
+    border-radius: 0;
+    font-size: 20px;
+}
+
+.sudoku-cell:disabled {
+    background: var(--paper);
+    color: var(--text);
+    font-weight: 700;
+}
+
+.message {
+    margin: 18px 0;
+    font-weight: 600;
+    color: var(--green);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.stat-card {
+    background: var(--paper);
+    padding: 22px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.stat-card h2 {
+    font-size: 30px;
+    color: var(--maroon);
+}
+
+footer {
+    border-top: 1px solid var(--border);
+    text-align: center;
+    padding: 22px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    #app {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .puzzle-art {
+        margin: 20px auto;
+    }
+
+    .memory-grid {
+        grid-template-columns: repeat(4, 60px);
+    }
+
+    .memory-card {
+        height: 60px;
+    }
+}

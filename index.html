@@ -1,178 +1,31 @@
+
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>Logic Puzzle Arena — Field Manual</title>
-      <meta name="description"
-            content="A browser-based brain-training puzzle platform. Five reasoning modules, one manual.">
-      <link rel="stylesheet" href="css/field-manual.css">
-      <link rel="stylesheet" href="css/field-manual-components.css">
-      <link rel="stylesheet" href="css/field-manual-pages.css">
-      <link rel="stylesheet" href="css/field-manual-responsive.css">
-  </head>
-  <body>
-      <header class="masthead">
-          <div class="sheet masthead__bar">
-              <a class="brand" href="index.html">
-                  <span class="brand__mark">
-                      <svg>
-                          <use href="#icon-brand"></use>
-                      </svg>
-                  </span>
-                  <span class="brand__name">
-                      Logic Puzzle Arena
-                  </span>
-                  <span class="brand__doc">
-                      FIELD MANUAL — ED. 01
-                  </span>
-              </a>
-              <nav class="primary-nav">
-                  <a href="dashboard.html">
-                      Dashboard
-                  </a>
-                  <a href="statistics.html">
-                      Statistics
-                  </a>
-                  <a href="how-to-play.html">
-                      How to Play
-                  </a>
-              </nav>
-          </div>
-      </header>
-      <main id="main">
-          <section class="sheet hero">
-              <div>
-                  <p class="eyebrow">
-                      DOC. LPA-00 — ENTRY POINT
-                  </p>
-                  <h1 class="hero__title">
-                      A field manual for reasoning under structure.
-                  </h1>
-                  <p class="hero__lede">
-                      Logic Puzzle Arena collects five disciplined reasoning
-                      drills — deduction, spatial recall, pattern recognition,
-                      spatial reasoning, and linguistic reconstruction —
-                      laid out like a technical manual, not a game menu.
-                  </p>
-                  <div class="hero__actions">
-                      <a class="btn btn--primary" href="dashboard.html">
-                          Open Dashboard
-                      </a>
-                      <a class="btn" href="how-to-play.html">
-                          Read the Manual
-                      </a>
-                  </div>
-              </div>
-              <div class="hero__plate ticked">
-                  <p class="spec-marker">
-                      FIG. 01 — MODULE INDEX
-                  </p>
-                  <div class="hero__plate-grid">
-                      <div class="hero__plate-cell">
-                          <svg>
-                              <use href="#icon-sudoku"></use>
-                          </svg>
-                      </div>
-                      <div class="hero__plate-cell">
-                          <svg>
-                              <use href="#icon-memory"></use>
-                          </svg>
-                      </div>
-                      <div class="hero__plate-cell">
-                          <svg>
-                              <use href="#icon-sequence"></use>
-                          </svg>
-                      </div>
-                      <div class="hero__plate-cell">
-                          <svg>
-                              <use href="#icon-sliding"></use>
-                          </svg>
-                      </div>
-                      <div class="hero__plate-cell">
-                          <svg>
-                              <use href="#icon-word"></use>
-                          </svg>
-                      </div>
-                  </div>
-                  <div class="hero__plate-caption">
-                      <span>05 MODULES</span>
-                      <span>SCALE 1:1</span>
-                  </div>
-              </div>
-          </section>  
-          <section class="sheet legend-strip">
-              <div class="legend-strip__item">
-                  <p class="legend-strip__num">
-                      01
-                  </p>
-                  <h3 class="legend-strip__title">
-                      No accounts, no server
-                  </h3>
-                  <p class="legend-strip__desc">
-                      Runs entirely in the browser.
-                      Progress is kept on this device via Local Storage.
-                  </p>
-              </div>
-              <div class="legend-strip__item">
-                  <p class="legend-strip__num">
-                      02
-                  </p>
-                  <h3 class="legend-strip__title">
-                      Five independent modules
-                  </h3>
-                  <p class="legend-strip__desc">
-                      Each puzzle has its own rules engine,
-                      board, and scoring — reviewed and playable on its own.
-                  </p>
-              </div>
-              <div class="legend-strip__item">
-                  <p class="legend-strip__num">
-                      03
-                  </p>
-                  <h3 class="legend-strip__title">
-                      Every session logged
-                  </h3>
-                  <p class="legend-strip__desc">
-                      Best scores, best times, and play counts
-                      are tracked per module on the Statistics sheet.
-                  </p>
-              </div>
-          </section>
-          <section class="sheet build-section">
-              <div class="panel ticked">
-                  <div class="panel__header">
-                      <span class="spec-marker">
-                          NOTE — THIS BUILD
-                      </span>
-                      <span class="tag">
-                          STATIC PREVIEW
-                      </span>
-                  </div>
-                  <div class="panel__body">
-                      <p>
-                          This is a static UI prototype —
-                          screens and layout only, no gameplay logic yet.
-                          See
-                          <a href="how-to-play.html">
-                              How to Play
-                          </a>
-                          for the rules each module will follow
-                          once it is wired up.
-                      </p>
-                  </div>
-              </div>
-          </section>
-      </main>
-      <footer class="colophon">
-          <div class="sheet colophon__bar">
-              <span class="mono">
-                  LOGIC PUZZLE ARENA — STATIC UI ED. 01
-              </span>
-              <span>
-                  GLA University · Dept. of CSE · Static Frontend Prototype
-              </span>
-          </div>
-      </footer>
-  </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logic Puzzle Arena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo" onclick="showHome()">Logic Puzzle Arena</a>
+
+        <nav>
+            <button onclick="showHome()">Home</button>
+            <button onclick="showGames()">Games</button>
+            <button onclick="showStats()">Statistics</button>
+            <button onclick="showInstructions()">How to Play</button>
+        </nav>
+    </header>
+
+    <main id="app"></main>
+
+    <footer>
+        Logic Puzzle Arena | Train your brain, one puzzle at a time.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
 </html>
